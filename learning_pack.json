@@ -1,0 +1,128 @@
+{
+  "lecture_title": "Control Systems Fundamentals",
+  "total_segments": 4,
+  "sections": [
+    {
+      "section_id": 1,
+      "title": "Part 1: Control Systems Fundamentals",
+      "timestamp_span": "00:00 - 01:15",
+      "summary": "Welcome to today's lecture on Control Systems Fundamentals. The two main categories are open-loop control systems and closed-loop control systems.",
+      "key_concepts": [
+        "Control Systems Fundamentals"
+      ],
+      "source_quote": "Welcome to today's lecture on Control Systems Fundamentals. A control system manages, commands, directs, or regulates the behavior of oth..."
+    },
+    {
+      "section_id": 2,
+      "title": "Part 2: Open-Loop",
+      "timestamp_span": "01:16 - 02:45",
+      "summary": "In an open-loop control system, the control action is completely independent of the output of the system. Open-loop systems are simple and inexpensive, but they cannot automatically correct for external disturbances.",
+      "key_concepts": [
+        "Open-loop"
+      ],
+      "source_quote": "In an open-loop control system, the control action is completely independent of the output of the system. A classic example is an electri..."
+    },
+    {
+      "section_id": 3,
+      "title": "Part 3: Contrast",
+      "timestamp_span": "02:46 - 04:30",
+      "summary": "By contrast, a closed-loop control system\u2014also called a feedback control system\u2014uses a sensor to measure the actual output and compares it against the desired reference input. A home thermostat regulating room temperature is a standard example of closed-loop control.",
+      "key_concepts": [
+        "contrast",
+        "closed-loop",
+        "control",
+        "system\u2014also"
+      ],
+      "source_quote": "By contrast, a closed-loop control system\u2014also called a feedback control system\u2014uses a sensor to measure the actual output and compares i..."
+    },
+    {
+      "section_id": 4,
+      "title": "Part 4: Stability",
+      "timestamp_span": "04:31 - 06:00",
+      "summary": "Stability is the most critical requirement in control system design. If poles of the transfer function lie in the left-half of the s-plane, the linear time-invariant system is stable; poles in the right-half plane cause instability.",
+      "key_concepts": [
+        "Stability",
+        "Bounded-Input Bounded-Output",
+        "BIBO"
+      ],
+      "source_quote": "Stability is the most critical requirement in control system design. A system is Bounded-Input Bounded-Output (BIBO) stable if every boun..."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "What is explained about 'Control Systems Fundamentals' in Part 1: Control Systems Fundamentals?",
+      "back": "Welcome to today's lecture on Control Systems Fundamentals. The two main categories are open-loop control systems and closed-loop control systems.",
+      "timestamp_span": "00:00 - 01:15",
+      "source_quote": "Welcome to today's lecture on Control Systems Fundamentals. A control system manages, commands, directs, or regulates the behavior of oth..."
+    },
+    {
+      "front": "What is explained about 'Open-loop' in Part 2: Open-Loop?",
+      "back": "In an open-loop control system, the control action is completely independent of the output of the system. Open-loop systems are simple and inexpensive, but they cannot automatically correct for external disturbances.",
+      "timestamp_span": "01:16 - 02:45",
+      "source_quote": "In an open-loop control system, the control action is completely independent of the output of the system. A classic example is an electri..."
+    },
+    {
+      "front": "What is explained about 'contrast' in Part 3: Contrast?",
+      "back": "By contrast, a closed-loop control system\u2014also called a feedback control system\u2014uses a sensor to measure the actual output and compares it against the desired reference input. A home thermostat regulating room temperature is a standard example of closed-loop control.",
+      "timestamp_span": "02:46 - 04:30",
+      "source_quote": "By contrast, a closed-loop control system\u2014also called a feedback control system\u2014uses a sensor to measure the actual output and compares i..."
+    },
+    {
+      "front": "What is explained about 'Stability' in Part 4: Stability?",
+      "back": "Stability is the most critical requirement in control system design. If poles of the transfer function lie in the left-half of the s-plane, the linear time-invariant system is stable; poles in the right-half plane cause instability.",
+      "timestamp_span": "04:31 - 06:00",
+      "source_quote": "Stability is the most critical requirement in control system design. A system is Bounded-Input Bounded-Output (BIBO) stable if every boun..."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "[00:00 - 01:15] Which statement best reflects Part 1: Control Systems Fundamentals?",
+      "options": [
+        "A) Welcome to today's lecture on Control Systems Fundamentals. The two main categories are open-lo...",
+        "B) A topic not covered in this lecture segment.",
+        "C) A hardware-only step unrelated to the transcript span.",
+        "D) Deprecated without replacement in the source material."
+      ],
+      "correct_answer": "A) Welcome to today's lecture on Control Systems Fundamentals. The two main categories are open-lo...",
+      "explanation": "Supported by transcript span [00:00 - 01:15]: \"Welcome to today's lecture on Control Systems Fundamentals. A control system manages, commands, directs, or regulates the behavior of oth...\"",
+      "timestamp_span": "00:00 - 01:15"
+    },
+    {
+      "question": "[01:16 - 02:45] Which statement best reflects Part 2: Open-Loop?",
+      "options": [
+        "A) In an open-loop control system, the control action is completely independent of the output of t...",
+        "B) A topic not covered in this lecture segment.",
+        "C) A hardware-only step unrelated to the transcript span.",
+        "D) Deprecated without replacement in the source material."
+      ],
+      "correct_answer": "A) In an open-loop control system, the control action is completely independent of the output of t...",
+      "explanation": "Supported by transcript span [01:16 - 02:45]: \"In an open-loop control system, the control action is completely independent of the output of the system. A classic example is an electri...\"",
+      "timestamp_span": "01:16 - 02:45"
+    },
+    {
+      "question": "[02:46 - 04:30] Which statement best reflects Part 3: Contrast?",
+      "options": [
+        "A) By contrast, a closed-loop control system\u2014also called a feedback control system\u2014uses a sensor t...",
+        "B) A topic not covered in this lecture segment.",
+        "C) A hardware-only step unrelated to the transcript span.",
+        "D) Deprecated without replacement in the source material."
+      ],
+      "correct_answer": "A) By contrast, a closed-loop control system\u2014also called a feedback control system\u2014uses a sensor t...",
+      "explanation": "Supported by transcript span [02:46 - 04:30]: \"By contrast, a closed-loop control system\u2014also called a feedback control system\u2014uses a sensor to measure the actual output and compares i...\"",
+      "timestamp_span": "02:46 - 04:30"
+    },
+    {
+      "question": "[04:31 - 06:00] Which statement best reflects Part 4: Stability?",
+      "options": [
+        "A) Stability is the most critical requirement in control system design. If poles of the transfer f...",
+        "B) A topic not covered in this lecture segment.",
+        "C) A hardware-only step unrelated to the transcript span.",
+        "D) Deprecated without replacement in the source material."
+      ],
+      "correct_answer": "A) Stability is the most critical requirement in control system design. If poles of the transfer f...",
+      "explanation": "Supported by transcript span [04:31 - 06:00]: \"Stability is the most critical requirement in control system design. A system is Bounded-Input Bounded-Output (BIBO) stable if every boun...\"",
+      "timestamp_span": "04:31 - 06:00"
+    }
+  ],
+  "warnings": []
+}
